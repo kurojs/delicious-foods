@@ -1,0 +1,29 @@
+{
+  "himno": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "comida:himno-nacional-mexicano-con-letra",
+        "stream": false
+      }
+    ]
+  },
+  "pollo": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "comida:y2mate.com-chicken-sound-effect",
+        "stream": false
+      }
+    ]
+  },
+  "cola": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "comida:y2mate.com-puta-que-rico-eh-sonido",
+        "stream": false
+      }
+    ]
+  }
+}

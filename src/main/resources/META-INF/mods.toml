@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="Academic Free License v3.0"
+issueTrackerURL="https://github.com/yourusername/comida/issues"
+
+[[mods]]
+modId="comida"
+version="1.0.0"
+displayName="Comida"
+updateJSONURL=""
+displayURL="https://github.com/yourusername/comida"
+logoFile=""
+credits="Decompiled and rebuilt for Forge MDK"
+authors="52563"
+description='''
+A Minecraft mod that adds various delicious food items to the game, including sushi, ramen, pizza, and many more culinary delights.
+'''
+
+[[dependencies.comida]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.comida]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2]"
+    ordering="NONE"
+    side="BOTH"

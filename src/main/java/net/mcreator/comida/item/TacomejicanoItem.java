@@ -1,0 +1,56 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.network.chat.Component
+ *  net.minecraft.world.entity.Entity
+ *  net.minecraft.world.entity.LivingEntity
+ *  net.minecraft.world.food.FoodProperties$Builder
+ *  net.minecraft.world.item.CreativeModeTab
+ *  net.minecraft.world.item.Item
+ *  net.minecraft.world.item.Item$Properties
+ *  net.minecraft.world.item.ItemStack
+ *  net.minecraft.world.item.Rarity
+ *  net.minecraft.world.item.TooltipFlag
+ *  net.minecraft.world.level.Level
+ *  net.minecraft.world.level.LevelAccessor
+ */
+package net.mcreator.comida.item;
+
+import net.mcreator.comida.init.ComidaModTabs;
+
+import java.util.List;
+import net.mcreator.comida.procedures.TacoProcedure;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+
+public class TacomejicanoItem
+extends Item {
+    public TacomejicanoItem() {
+        super(new Item.Properties().tab(ComidaModTabs.FAST_FOOD).stacksTo(64).rarity(Rarity.EPIC).food(new FoodProperties.Builder().nutrition(10).saturationMod(1.6f).alwaysEat().build()));
+    }
+
+    public void appendHoverText(ItemStack itemstack, Level world, List<Component> list, TooltipFlag flag) {
+        super.appendHoverText(itemstack, world, list, flag);
+        list.add((Component)Component.literal((String)"Saca el orgullo mejicano que llevas en lo profundo de tu alma"));
+    }
+
+    public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
+        ItemStack retval = super.finishUsingItem(itemstack, world, entity);
+        double x = entity.getX();
+        double y = entity.getY();
+        double z = entity.getZ();
+        TacoProcedure.execute((LevelAccessor)world, x, y, z, (Entity)entity);
+        return retval;
+    }
+}
+
