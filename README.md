@@ -4,6 +4,10 @@ A Minecraft mod that adds a diverse collection of international foods including 
 
 ## Features
 
+![Foods Preview](https://i.imgur.com/2IWd4Ql.png)
+
+https://i.imgur.com/IpbHaLt.mp4
+
 ### Japanese Food
 - Sushi
 - Ramen
